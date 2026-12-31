@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block specific_css %}
+    <link rel="stylesheet" href="{% static 'css/cart.css' %}">
+{% endblock %}
+{% block main %}
+<div class="main-box">
+    <h1 id="cart">&nbsp;CART&nbsp;</h1>
+        {% for item in cartitems %}
+        <div class="cart-box">
+            <div class="image">
+                {% if item.product.picture %}
+                <a href="{% url 'detailurl' item.product.pk %}"><img src="{{item.product.picture.url}}" alt=""></a>
+                {% endif %}
+            </div>
+            <div class="details"> 
+                <strong><p>{{item.product.prdname}}</p></strong>
+                <p><strong>Quantity : </strong>{{ item.quantity }}</p>
+                <p><strong>amount : </strong>₹{{ item.amount }}</p>
+                <a href="{% url 'deletecartitesmurl' item.cartno %}"><img src="{% static 'image/delete.png' %}" alt=""></a>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    <div class="submit">
+    {% if cartno %}
+        <form action="{% url 'ordersviewurl' cartno %}" method="post">
+            {% csrf_token %}
+            <input type="submit" name="" id="button" value="Check-Out">
+        </form>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

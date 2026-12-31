@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+{% load static %}
+<html>
+    <head>
+        <link rel="stylesheet" href="{% static 'css/base.css' %}">
+        {% block specific_css %}
+        {% endblock %}
+    </head>
+    <body>
+        <div class="main-box">
+            <div class="sub-box1">
+                <a href="{% url 'homeurl' %}" id="homeicon"><img src="{% static 'image/home.png' %}" alt=""></a>
+                <a href="{% url 'homeurl' %}"><header><h1><strong id="head">Y</strong>MART</h1></header></a>
+                <a href="{% url 'getcartitemsurl' %}" id="carticon"><img src="{% static 'image/cart1.png' %}" alt=""></a>
+            </div>
+            <div class="sub-box2">
+                {% block main %}
+
+                {% endblock %}
+            </div>
+        </div>
+    </body>
+</html>   

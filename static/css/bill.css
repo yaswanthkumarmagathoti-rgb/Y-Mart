@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main-box .heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 8%;
+    width: 30vw;
+    margin-top: 10px;
+    border-radius: 10px;
+    background: rgb(219, 119, 119);
+    color: rgb(1, 0, 63);
+}
+.main-box .heading h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.main-box .check-out-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: rgb(182, 233, 233);
+    border-radius: 15px;
+    margin-top: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    width: 30vw;
+    height: auto;
+    padding: 30px 25px;
+    margin-top: 15px;
+}
+.main-box .check-out-box .table{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    align-items: center;
+    height: auto;
+    margin-top: 30px;
+}
+.main-box .check-out-box .table table{
+    padding: auto;
+    border-bottom: 2px solid #333;
+    color: #222;
+    font-size: 15px;
+}
+.main-box .check-out-box .table th,
+.main-box .check-out-box .table td{
+    padding: 5px 5px;
+    text-align: center;
+}
+.main-box .check-out-box .bill-action{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 40px;
+    margin-top: 20px;
+    width: 100%;
+}
+.main-box .check-out-box .bill-action button{
+    padding: 10px 20px;
+    background-color: rgb(219, 119, 119);
+    color: #222;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.bill-action button:hover{
+    background-color: rgb(195,95,95);
+}
+.main-box .check-out-box .bill-action a{
+    padding: 10px 20px;
+    background-color: #f3f4f6;
+    color: #333;
+    border: 1px solid #d1d5db;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.bill-action a:hover{
+    background-color: rgb(195,95,95);
+}

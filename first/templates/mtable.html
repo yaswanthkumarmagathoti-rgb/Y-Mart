@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            header{
+                background: rgb(207, 207, 53);
+                color: red;
+                text-align: center;
+                height: 10vh;
+                width: 100%;
+            }
+            .box{
+                margin-top: 30px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                width: 50%;
+                height: 80vh;
+                background: #96d486;
+                border-radius: 12px;
+                box-shadow: 0 8px 10px rgb(135, 226, 135);
+            }
+            .box .box2{
+                padding: 15px 0;
+                box-sizing: border-box;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                margin-top: 10px;
+                width: 50%;
+                height: auto;
+                min-height: 300px;
+                background: #5cc7e2;
+                border-radius: 12px;
+                box-shadow: 0 8px 10px rgb(41, 187, 41);
+            }
+            #sub{
+                color: red;
+                background: rgb(115, 212, 188);
+                border: none;
+                font-size: 16px;
+                font-weight: 10px;
+                transition: 0.2s;
+            }
+            #sub:hover{
+                background-color: blue;
+            }
+            .box input[type='text']{
+                color: rgb(92, 38, 180);
+                border: none;
+                font-size: 16px;
+                font-weight: 10px;
+                transition: 0.2s;
+            }
+        </style>
+    </head>
+    <body>
+        <header><h1><strong>MATH</strong></h1></header>
+        <div class="box">
+            <form action="" method="POST">
+                {% csrf_token %}
+                <label for="">
+                    value
+                    <input type="text" name="t1" id="">
+                </label>
+                <input id="sub" name="tab" type="submit" value="result">
+            </form>
+            <div class="box2">
+            {% for i in result %}
+                <p>{{i}}</p>
+            {% endfor %}
+            </div>
+        </div>
+    </body>
+</html>

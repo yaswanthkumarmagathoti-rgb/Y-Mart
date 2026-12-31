@@ -1,0 +1,68 @@
+.main-box{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+    height: auto;
+}
+.main-box #cart{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #82b0ec;
+    border-radius: 5px;
+    color: antiquewhite;
+}
+.main-box .cart-box .image img{
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+.main-box .cart-box .image{
+    margin-right: 200px;
+    border-radius: 30px;
+
+}
+.main-box .cart-box{
+    display: flex;
+    flex-direction: row;
+    width: 50vw;
+    height: 180px;
+    border-radius: 20px;
+    background-color: rgb(182, 231, 231);
+    align-items: center;
+    justify-content: center;
+}
+.main-box .submit{
+    width: 60vw;
+    height: 50px;
+    text-align: right;
+    margin-top: 20px;
+}
+.main-box .submit input[type=submit]{
+    height: 30px;
+    width: 100px;
+    font-size: large;
+    border: none;
+    font-weight: 600;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    background: rgba(214, 102, 50, 0.795);
+    color: beige;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-right: 30px;
+}
+.main-box .cart-box .details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    line-height: 20px;
+}
+.main-box .cart-box .details img{
+    height: 30px;
+    width: 30px;
+    margin-top: 20px;
+}

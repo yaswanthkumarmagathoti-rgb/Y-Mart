@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block specific_css %}
+    <link rel="stylesheet" href="{% static 'css/bill.css' %}">
+{% endblock %}
+{% block main %}
+<div class="main-box">
+    <div class="heading">
+    <h1>CHECK-OUT</h1>
+    </div>
+    <div class="check-out-box">
+        <div class="table">
+            <table>
+                <tr><th><b>Product</b></th><th><b>Quantity</b></th><th><b>Amount</b></th></tr>
+                    {% for item in orderitems %}
+                        <tr><td>{{item.product.prdname}}</td><td>{{item.quantity}}</td><td>{{item.amount}}</td></tr>
+                    {% endfor %}
+                    <tr><td colspan="2"><strong>Grand Total</strong></td><td><strong>₹{{ total_sum  }}</strong></td></tr>
+            </table>
+        </div>
+        <div class="bill-action">
+            <button type="button" onclick="window.print()">Print Bill</button>
+            <a href="{% url 'homeurl' %}">Continue Shopping</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
